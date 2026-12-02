@@ -1,0 +1,57 @@
+<!-- header.component.html -->
+<header class="main-header">
+  <div class="header-container">
+    <!-- Left Section: Branding Logo & Home Route Link -->
+    <div class="header-brand" routerLink="/home" style="cursor: pointer;">
+      <div class="logo-icon">H</div>
+      <span class="logo-text">HRMS<span class="text-primary">.Portal</span></span>
+    </div>
+
+    <!-- Center Navigation Actions: Dynamic Context Blocks -->
+    <div class="header-navigation">
+      <button class="nav-btn" routerLink="/home" routerLinkActive="active-link">
+        <span class="btn-icon">🏠</span>
+        <span class="btn-text">Home</span>
+      </button>
+      
+      <!-- 💡 Condition Check: Agar user logged in NAHI hai toh Login/Register dikhao -->
+      @if (!authService.isLoggedIn()) {
+        <button class="nav-btn" routerLink="/login" routerLinkActive="active-link">
+          <span class="btn-icon">🔑</span>
+          <span class="btn-text">Login</span>
+        </button>
+        
+        <button class="nav-btn nav-btn-primary" routerLink="/register" routerLinkActive="active-link-primary">
+          <span class="btn-icon">📝</span>
+          <span class="btn-text">Register</span>
+        </button>
+      } @else {
+        <!-- 💡 Agar user logged in HAI toh Dashboard aur Log Out buttons dikhao -->
+        <button class="nav-btn" routerLink="/dashboard" routerLinkActive="active-link">
+          <span class="btn-icon">📊</span>
+          <span class="btn-text">Dashboard</span>
+        </button>
+
+        <button class="nav-btn" (click)="onLogoutClick()" style="color: #ff4d4d; border: 1px solid #ff4d4d; background: transparent; border-radius: 6px;">
+          <span class="btn-icon">🚪</span>
+          <span class="btn-text">Log Out</span>
+        </button>
+      }
+    </div>
+
+    <!-- Right Section: Actions Panel (Sirf authenticated users ke liye active) -->
+    <div class="header-actions">
+      @if (authService.isLoggedIn()) {
+        <button class="action-btn" aria-label="Notifications">
+          <span class="badge">3</span>
+          <span class="icon">🔔</span>
+        </button>
+        
+        <!-- User dynamic profile mapping profile block -->
+        <div class="avatar" routerLink="/profile" style="cursor: pointer;" [title]="getUserName()">
+          <img [src]="getAvatarUrl()" alt="User Avatar" />
+        </div>
+      }
+    </div>
+  </div>
+</header>

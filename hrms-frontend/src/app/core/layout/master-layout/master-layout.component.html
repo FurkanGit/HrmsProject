@@ -1,0 +1,12 @@
+<div class="master-app-container">
+  <!-- Header shows on EVERY page wrapped by this layout -->
+  <app-header></app-header>
+
+  <!-- This area dynamically switches between Public Pages and Sidebar-nested Layouts -->
+  <main class="master-main-content">
+    <router-outlet></router-outlet>
+  </main>
+
+  <!-- Footer shows on EVERY page wrapped by this layout -->
+  <app-footer></app-footer>
+</div>

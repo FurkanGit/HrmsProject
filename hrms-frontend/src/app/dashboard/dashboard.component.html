@@ -1,0 +1,134 @@
+<!-- dashboard.component.html -->
+<div class="dashboard-container">
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-icon">▲</div>
+      <h2>Enterprise</h2>
+    </div>
+    
+    <nav class="sidebar-menu">
+      <a href="#" class="menu-item active">
+        <span class="icon">📊</span> Overview
+      </a>
+      <a href="#" class="menu-item">
+        <span class="icon">📈</span> Analytics
+      </a>
+      <a href="#" class="menu-item">
+        <span class="icon">👥</span> Customers
+      </a>
+      <a href="#" class="menu-item">
+        <span class="icon">⚙️</span> Settings
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-avatar">JD</div>
+      <div class="user-info">
+        <span class="user-name">John Doe</span>
+        <span class="user-email">john@company.com</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    <!-- Top Header -->
+    <header class="content-header">
+      <div class="header-title">
+        <h1>Dashboard</h1>
+        <p>Welcome back! Here is your business performance summary.</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn-secondary">Export Report</button>
+        <button class="btn-primary">+ New Action</button>
+      </div>
+    </header>
+
+    <!-- Metrics Grid -->
+    <section class="metrics-grid">
+      <div class="metric-card">
+        <div class="metric-header">
+          <span class="metric-title">Total Revenue</span>
+          <span class="metric-badge positive">+12.5%</span>
+        </div>
+        <div class="metric-value">$48,259.80</div>
+        <div class="metric-footer">vs last month</div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-header">
+          <span class="metric-title">Active Subscriptions</span>
+          <span class="metric-badge positive">+4.2%</span>
+        </div>
+        <div class="metric-value">1,832</div>
+        <div class="metric-footer">vs last month</div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-header">
+          <span class="metric-title">Conversion Rate</span>
+          <span class="metric-badge negative">-0.8%</span>
+        </div>
+        <div class="metric-value">2.4%</div>
+        <div class="metric-footer">vs last month</div>
+      </div>
+    </section>
+
+    <!-- Data Table Section -->
+    <section class="table-section">
+      <div class="table-header">
+        <h3>Recent Transactions</h3>
+        <a href="#" class="view-all">View all</a>
+      </div>
+      
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Customer</th>
+              <th>Status</th>
+              <th>Date</th>
+              <th>Amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <div class="customer-cell">
+                  <div class="initials-avatar">OP</div>
+                  <div>Olivia Palmer</div>
+                </div>
+              </td>
+              <td><span class="status-tag success">Paid</span></td>
+              <td>Oct 28, 2026</td>
+              <td>$1,200.00</td>
+            </tr>
+            <tr>
+              <td>
+                <div class="customer-cell">
+                  <div class="initials-avatar">WM</div>
+                  <div>William Morris</div>
+                </div>
+              </td>
+              <td><span class="status-tag warning">Pending</span></td>
+              <td>Oct 27, 2026</td>
+              <td>$350.00</td>
+            </tr>
+            <tr>
+              <td>
+                <div class="customer-cell">
+                  <div class="initials-avatar">EH</div>
+                  <div>Emma Harris</div>
+                </div>
+              </td>
+              <td><span class="status-tag danger">Failed</span></td>
+              <td>Oct 25, 2026</td>
+              <td>$89.00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>

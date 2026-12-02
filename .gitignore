@@ -1,0 +1,11 @@
+﻿node_modules/
+dist/
+.angular/
+target/
+build/
+.gradle/
+*.jar
+*.war
+.idea/
+.vscode/
+.DS_Store
